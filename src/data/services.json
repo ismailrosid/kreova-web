@@ -1,0 +1,144 @@
+{
+  "id": [
+    {
+      "id": "website-development",
+      "slug": "website-development",
+      "icon": "Globe",
+      "title": "Pengembangan Website",
+      "description": "Membangun kehadiran digital yang cepat, responsif, dan terstruktur untuk memperkuat kredibilitas serta konversi bisnis.",
+      "features": [
+        "Website Company Profile",
+        "Website E-Commerce",
+        "Landing Page",
+        "Aplikasi Web Kustom"
+      ],
+      "link": "/services/website-development"
+    },
+    {
+      "id": "application-development",
+      "slug": "application-development",
+      "icon": "Cpu",
+      "title": "Pengembangan Aplikasi",
+      "description": "Merancang sistem perangkat lunak dan aplikasi mobile yang andal untuk menyederhanakan operasional bisnis Anda.",
+      "features": [
+        "Aplikasi Mobile",
+        "Sistem Manajemen Bisnis",
+        "ERP & Perangkat Lunak Kustom"
+      ],
+      "link": "/services/application-development"
+    },
+    {
+      "id": "creative-branding",
+      "slug": "creative-branding",
+      "icon": "Palette",
+      "title": "Kreatif & Branding",
+      "description": "Menciptakan identitas visual yang kuat, konsisten, dan mudah dikenali di setiap titik interaksi pelanggan.",
+      "features": [
+        "Identitas Merek",
+        "Desain Logo",
+        "Desain Grafis",
+        "Desain Media Sosial"
+      ],
+      "link": "/services/creative-branding"
+    },
+    {
+      "id": "multimedia-production",
+      "slug": "multimedia-production",
+      "icon": "Film",
+      "title": "Produksi Multimedia",
+      "description": "Menghadirkan aset visual dinamis yang mengomunikasikan cerita merek Anda secara profesional dan menarik.",
+      "features": [
+        "Video Editing",
+        "Motion Graphics",
+        "Animasi",
+        "Fotografi & Videografi"
+      ],
+      "link": "/services/multimedia-production"
+    },
+    {
+      "id": "digital-marketing",
+      "slug": "digital-marketing",
+      "icon": "TrendingUp",
+      "title": "Pemasaran Digital",
+      "description": "Meningkatkan jangkauan, visibilitas pencarian, dan keterlibatan audiens melalui strategi digital yang terarah.",
+      "features": [
+        "Search Engine Optimization (SEO)",
+        "Manajemen Media Sosial",
+        "Kampanye Digital",
+        "Pembuatan Konten"
+      ],
+      "link": "/services/digital-marketing"
+    }
+  ],
+  "en": [
+    {
+      "id": "website-development",
+      "slug": "website-development",
+      "icon": "Globe",
+      "title": "Website Development",
+      "description": "Building fast, responsive, and well-structured web platforms that strengthen credibility and drive business conversion.",
+      "features": [
+        "Company Profile Website",
+        "E-Commerce Website",
+        "Landing Page",
+        "Custom Web Application"
+      ],
+      "link": "/services/website-development"
+    },
+    {
+      "id": "application-development",
+      "slug": "application-development",
+      "icon": "Cpu",
+      "title": "Application Development",
+      "description": "Engineering reliable mobile apps and business software tailored to streamline your daily operations.",
+      "features": [
+        "Mobile Application",
+        "Business Management System",
+        "ERP & Custom Software"
+      ],
+      "link": "/services/application-development"
+    },
+    {
+      "id": "creative-branding",
+      "slug": "creative-branding",
+      "icon": "Palette",
+      "title": "Creative & Branding",
+      "description": "Crafting distinctive, cohesive visual identities that build lasting recognition across every customer touchpoint.",
+      "features": [
+        "Brand Identity",
+        "Logo Design",
+        "Graphic Design",
+        "Social Media Design"
+      ],
+      "link": "/services/creative-branding"
+    },
+    {
+      "id": "multimedia-production",
+      "slug": "multimedia-production",
+      "icon": "Film",
+      "title": "Multimedia Production",
+      "description": "Producing dynamic visual storytelling assets that communicate your brand message with clarity and impact.",
+      "features": [
+        "Video Editing",
+        "Motion Graphics",
+        "Animation",
+        "Photography & Videography"
+      ],
+      "link": "/services/multimedia-production"
+    },
+    {
+      "id": "digital-marketing",
+      "slug": "digital-marketing",
+      "icon": "TrendingUp",
+      "title": "Digital Marketing",
+      "description": "Expanding search visibility, audience engagement, and measurable growth through focused digital strategies.",
+      "features": [
+        "Search Engine Optimization",
+        "Social Media Management",
+        "Digital Campaign",
+        "Content Creation"
+      ],
+      "link": "/services/digital-marketing"
+    }
+  ]
+}

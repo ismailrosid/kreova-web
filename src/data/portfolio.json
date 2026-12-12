@@ -1,0 +1,120 @@
+{
+  "id": {
+    "categories": [
+      { "slug": "website", "label": "Website" },
+      { "slug": "application", "label": "Aplikasi" },
+      { "slug": "branding", "label": "Branding" },
+      { "slug": "multimedia", "label": "Multimedia" },
+      { "slug": "marketing", "label": "Pemasaran" }
+    ],
+    "items": [
+      {
+        "slug": "sample-corporate-web-portal",
+        "title": "Portal Korporat & Sistem Katalog B2B",
+        "category": "Website",
+        "categorySlug": "website",
+        "clientOrIndustry": "Studi Kasus Contoh — Sektor Industri",
+        "description": "Perancangan ulang situs perusahaan dan katalog produk interaktif dengan struktur informasi yang jelas serta performa tinggi.",
+        "thumbnail": "/images/portfolio/project-web.svg",
+        "isSample": true,
+        "sampleLabel": "Proyek Contoh",
+        "tags": ["Company Profile", "Katalog Digital", "SEO-Ready"]
+      },
+      {
+        "slug": "sample-operations-dashboard",
+        "title": "Sistem Manajemen Operasional Terpadu",
+        "category": "Aplikasi",
+        "categorySlug": "application",
+        "clientOrIndustry": "Studi Kasus Contoh — Logistik & Distribusi",
+        "description": "Aplikasi web manajemen inventori, pelacakan pesanan, dan pelaporan internal berbasis peran untuk tim operasional.",
+        "thumbnail": "/images/portfolio/project-app.svg",
+        "isSample": true,
+        "sampleLabel": "Proyek Contoh",
+        "tags": ["Web App", "ERP Modular", "API-Ready"]
+      },
+      {
+        "slug": "sample-brand-identity-system",
+        "title": "Sistem Identitas Merek & Panduan Visual",
+        "category": "Branding",
+        "categorySlug": "branding",
+        "clientOrIndustry": "Studi Kasus Contoh — UMKM & Ritel Modern",
+        "description": "Pengembangan logo, palet warna, tipografi, dan templat komunikasi visual untuk membangun citra merek yang konsisten.",
+        "thumbnail": "/images/portfolio/project-brand.svg",
+        "isSample": true,
+        "sampleLabel": "Proyek Contoh",
+        "tags": ["Brand Identity", "Logo Design", "Visual Guidelines"]
+      },
+      {
+        "slug": "sample-motion-product-launch",
+        "title": "Kampanye Peluncuran Produk & Motion",
+        "category": "Multimedia",
+        "categorySlug": "multimedia",
+        "clientOrIndustry": "Studi Kasus Contoh — Teknologi Konsumen",
+        "description": "Produksi video penjelasan produk dan aset motion graphics multi-rasio untuk mendukung peluncuran kampanye digital.",
+        "thumbnail": "/images/portfolio/project-media.svg",
+        "isSample": true,
+        "sampleLabel": "Proyek Contoh",
+        "tags": ["Motion Graphics", "Video Editing", "Digital Assets"]
+      }
+    ]
+  },
+  "en": {
+    "categories": [
+      { "slug": "website", "label": "Website" },
+      { "slug": "application", "label": "Application" },
+      { "slug": "branding", "label": "Branding" },
+      { "slug": "multimedia", "label": "Multimedia" },
+      { "slug": "marketing", "label": "Marketing" }
+    ],
+    "items": [
+      {
+        "slug": "sample-corporate-web-portal",
+        "title": "Corporate Portal & B2B Catalog System",
+        "category": "Website",
+        "categorySlug": "website",
+        "clientOrIndustry": "Sample Case Study — Industrial Sector",
+        "description": "Modern corporate website and interactive product catalog designed for clear information architecture and fast performance.",
+        "thumbnail": "/images/portfolio/project-web.svg",
+        "isSample": true,
+        "sampleLabel": "Sample Project",
+        "tags": ["Company Profile", "Digital Catalog", "SEO-Ready"]
+      },
+      {
+        "slug": "sample-operations-dashboard",
+        "title": "Integrated Business Operations System",
+        "category": "Application",
+        "categorySlug": "application",
+        "clientOrIndustry": "Sample Case Study — Logistics & Distribution",
+        "description": "Role-based web application for inventory management, order tracking, and structured internal reporting.",
+        "thumbnail": "/images/portfolio/project-app.svg",
+        "isSample": true,
+        "sampleLabel": "Sample Project",
+        "tags": ["Web App", "Modular ERP", "API-Ready"]
+      },
+      {
+        "slug": "sample-brand-identity-system",
+        "title": "Brand Identity & Visual Guideline System",
+        "category": "Branding",
+        "categorySlug": "branding",
+        "clientOrIndustry": "Sample Case Study — Modern Retail & SME",
+        "description": "Complete logo system, color architecture, typography, and digital communication templates for brand consistency.",
+        "thumbnail": "/images/portfolio/project-brand.svg",
+        "isSample": true,
+        "sampleLabel": "Sample Project",
+        "tags": ["Brand Identity", "Logo Design", "Visual Guidelines"]
+      },
+      {
+        "slug": "sample-motion-product-launch",
+        "title": "Product Launch & Motion Campaign",
+        "category": "Multimedia",
+        "categorySlug": "multimedia",
+        "clientOrIndustry": "Sample Case Study — Consumer Tech",
+        "description": "Product explainer video and multi-format motion graphics package crafted for digital launch campaigns.",
+        "thumbnail": "/images/portfolio/project-media.svg",
+        "isSample": true,
+        "sampleLabel": "Sample Project",
+        "tags": ["Motion Graphics", "Video Editing", "Digital Assets"]
+      }
+    ]
+  }
+}

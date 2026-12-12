@@ -1,0 +1,318 @@
+{
+  "id": {
+    "brand": "KREOVA",
+    "cta": {
+      "label": "Mari Diskusi",
+      "link": "/contact"
+    },
+    "menuAriaLabel": "Navigasi utama",
+    "openMenuLabel": "Buka menu",
+    "closeMenuLabel": "Tutup menu",
+    "items": [
+      {
+        "label": "Beranda",
+        "link": "/"
+      },
+      {
+        "label": "Tentang Kami",
+        "link": "/about",
+        "children": [
+          {
+            "label": "Profil KREOVA",
+            "link": "/about"
+          },
+          {
+            "label": "Proses Kerja",
+            "link": "/#process"
+          },
+          {
+            "label": "Mengapa KREOVA",
+            "link": "/#why-kreova"
+          }
+        ]
+      },
+      {
+        "label": "Layanan",
+        "link": "/services",
+        "children": [
+          {
+            "label": "Pengembangan Website",
+            "link": "/services/website-development",
+            "children": [
+              {
+                "label": "Website Company Profile",
+                "link": "/services/website-development/company-profile"
+              },
+              {
+                "label": "Website E-Commerce",
+                "link": "/services/website-development/e-commerce"
+              },
+              {
+                "label": "Landing Page",
+                "link": "/services/website-development/landing-page"
+              },
+              {
+                "label": "Aplikasi Web Kustom",
+                "link": "/services/website-development/custom-web-app"
+              }
+            ]
+          },
+          {
+            "label": "Pengembangan Aplikasi",
+            "link": "/services/application-development",
+            "children": [
+              {
+                "label": "Aplikasi Mobile",
+                "link": "/services/application-development/mobile-app"
+              },
+              {
+                "label": "Sistem Manajemen Bisnis",
+                "link": "/services/application-development/business-management"
+              },
+              {
+                "label": "ERP & Perangkat Lunak Kustom",
+                "link": "/services/application-development/erp-custom-software"
+              }
+            ]
+          },
+          {
+            "label": "Kreatif & Branding",
+            "link": "/services/creative-branding",
+            "children": [
+              {
+                "label": "Identitas Merek",
+                "link": "/services/creative-branding/brand-identity"
+              },
+              {
+                "label": "Desain Logo",
+                "link": "/services/creative-branding/logo-design"
+              },
+              {
+                "label": "Desain Grafis",
+                "link": "/services/creative-branding/graphic-design"
+              },
+              {
+                "label": "Desain Media Sosial",
+                "link": "/services/creative-branding/social-media-design"
+              }
+            ]
+          },
+          {
+            "label": "Produksi Multimedia",
+            "link": "/services/multimedia-production",
+            "children": [
+              {
+                "label": "Video Editing",
+                "link": "/services/multimedia-production/video-editing"
+              },
+              {
+                "label": "Motion Graphics",
+                "link": "/services/multimedia-production/motion-graphics"
+              },
+              {
+                "label": "Animasi",
+                "link": "/services/multimedia-production/animation"
+              },
+              {
+                "label": "Fotografi & Videografi",
+                "link": "/services/multimedia-production/photography-videography"
+              }
+            ]
+          },
+          {
+            "label": "Pemasaran Digital",
+            "link": "/services/digital-marketing",
+            "children": [
+              {
+                "label": "Search Engine Optimization (SEO)",
+                "link": "/services/digital-marketing/seo"
+              },
+              {
+                "label": "Manajemen Media Sosial",
+                "link": "/services/digital-marketing/social-media-management"
+              },
+              {
+                "label": "Kampanye Digital",
+                "link": "/services/digital-marketing/digital-campaign"
+              },
+              {
+                "label": "Pembuatan Konten",
+                "link": "/services/digital-marketing/content-creation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Portofolio",
+        "link": "/portfolio"
+      },
+      {
+        "label": "Wawasan",
+        "link": "/insights"
+      },
+      {
+        "label": "Kontak",
+        "link": "/contact"
+      }
+    ]
+  },
+  "en": {
+    "brand": "KREOVA",
+    "cta": {
+      "label": "Let's Talk",
+      "link": "/contact"
+    },
+    "menuAriaLabel": "Main navigation",
+    "openMenuLabel": "Open menu",
+    "closeMenuLabel": "Close menu",
+    "items": [
+      {
+        "label": "Home",
+        "link": "/"
+      },
+      {
+        "label": "About Us",
+        "link": "/about",
+        "children": [
+          {
+            "label": "About KREOVA",
+            "link": "/about"
+          },
+          {
+            "label": "Our Process",
+            "link": "/#process"
+          },
+          {
+            "label": "Why Choose Us",
+            "link": "/#why-kreova"
+          }
+        ]
+      },
+      {
+        "label": "Services",
+        "link": "/services",
+        "children": [
+          {
+            "label": "Website Development",
+            "link": "/services/website-development",
+            "children": [
+              {
+                "label": "Company Profile Website",
+                "link": "/services/website-development/company-profile"
+              },
+              {
+                "label": "E-Commerce Website",
+                "link": "/services/website-development/e-commerce"
+              },
+              {
+                "label": "Landing Page",
+                "link": "/services/website-development/landing-page"
+              },
+              {
+                "label": "Custom Web Application",
+                "link": "/services/website-development/custom-web-app"
+              }
+            ]
+          },
+          {
+            "label": "Application Development",
+            "link": "/services/application-development",
+            "children": [
+              {
+                "label": "Mobile Application",
+                "link": "/services/application-development/mobile-app"
+              },
+              {
+                "label": "Business Management System",
+                "link": "/services/application-development/business-management"
+              },
+              {
+                "label": "ERP & Custom Software",
+                "link": "/services/application-development/erp-custom-software"
+              }
+            ]
+          },
+          {
+            "label": "Creative & Branding",
+            "link": "/services/creative-branding",
+            "children": [
+              {
+                "label": "Brand Identity",
+                "link": "/services/creative-branding/brand-identity"
+              },
+              {
+                "label": "Logo Design",
+                "link": "/services/creative-branding/logo-design"
+              },
+              {
+                "label": "Graphic Design",
+                "link": "/services/creative-branding/graphic-design"
+              },
+              {
+                "label": "Social Media Design",
+                "link": "/services/creative-branding/social-media-design"
+              }
+            ]
+          },
+          {
+            "label": "Multimedia Production",
+            "link": "/services/multimedia-production",
+            "children": [
+              {
+                "label": "Video Editing",
+                "link": "/services/multimedia-production/video-editing"
+              },
+              {
+                "label": "Motion Graphics",
+                "link": "/services/multimedia-production/motion-graphics"
+              },
+              {
+                "label": "Animation",
+                "link": "/services/multimedia-production/animation"
+              },
+              {
+                "label": "Photography & Videography",
+                "link": "/services/multimedia-production/photography-videography"
+              }
+            ]
+          },
+          {
+            "label": "Digital Marketing",
+            "link": "/services/digital-marketing",
+            "children": [
+              {
+                "label": "Search Engine Optimization",
+                "link": "/services/digital-marketing/seo"
+              },
+              {
+                "label": "Social Media Management",
+                "link": "/services/digital-marketing/social-media-management"
+              },
+              {
+                "label": "Digital Campaign",
+                "link": "/services/digital-marketing/digital-campaign"
+              },
+              {
+                "label": "Content Creation",
+                "link": "/services/digital-marketing/content-creation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Portfolio",
+        "link": "/portfolio"
+      },
+      {
+        "label": "Insights",
+        "link": "/insights"
+      },
+      {
+        "label": "Contact",
+        "link": "/contact"
+      }
+    ]
+  }
+}

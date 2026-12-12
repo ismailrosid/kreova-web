@@ -1,0 +1,72 @@
+{
+  "id": {
+    "brandName": "KREOVA",
+    "positioning": "Creative Technology & Digital Solutions Agency",
+    "tagline": "Creative Solutions. Digital Possibilities.",
+    "description": "Kami mengubah ide menjadi pengalaman digital yang bermakna melalui teknologi, kreativitas, dan inovasi untuk UMKM, startup, hingga korporasi.",
+    "quickLinksTitle": "Tautan Cepat",
+    "quickLinks": [
+      { "label": "Beranda", "link": "/" },
+      { "label": "Tentang Kami", "link": "/about" },
+      { "label": "Portofolio", "link": "/portfolio" },
+      { "label": "Wawasan", "link": "/insights" },
+      { "label": "Kontak", "link": "/contact" }
+    ],
+    "servicesTitle": "Layanan",
+    "servicesLinks": [
+      { "label": "Pengembangan Website", "link": "/services/website-development" },
+      { "label": "Pengembangan Aplikasi", "link": "/services/application-development" },
+      { "label": "Kreatif & Branding", "link": "/services/creative-branding" },
+      { "label": "Produksi Multimedia", "link": "/services/multimedia-production" },
+      { "label": "Pemasaran Digital", "link": "/services/digital-marketing" }
+    ],
+    "contactTitle": "Hubungi Kami",
+    "contact": {
+      "email": "hello@kreova.id",
+      "phone": "+62 811-0000-0000",
+      "whatsappUrl": "https://wa.me/6281100000000",
+      "location": "Indonesia — Melayani Klien Lokal & Global"
+    },
+    "socialLinks": [
+      { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "Linkedin" },
+      { "name": "Instagram", "url": "https://instagram.com", "icon": "Instagram" },
+      { "name": "GitHub", "url": "https://github.com", "icon": "Github" }
+    ],
+    "copyright": "© 2026 KREOVA. Seluruh hak cipta dilindungi."
+  },
+  "en": {
+    "brandName": "KREOVA",
+    "positioning": "Creative Technology & Digital Solutions Agency",
+    "tagline": "Creative Solutions. Digital Possibilities.",
+    "description": "We transform ideas into meaningful digital experiences through technology, creativity, and innovation for SMEs, startups, and corporate enterprises.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "label": "Home", "link": "/" },
+      { "label": "About Us", "link": "/about" },
+      { "label": "Portfolio", "link": "/portfolio" },
+      { "label": "Insights", "link": "/insights" },
+      { "label": "Contact", "link": "/contact" }
+    ],
+    "servicesTitle": "Services",
+    "servicesLinks": [
+      { "label": "Website Development", "link": "/services/website-development" },
+      { "label": "Application Development", "link": "/services/application-development" },
+      { "label": "Creative & Branding", "link": "/services/creative-branding" },
+      { "label": "Multimedia Production", "link": "/services/multimedia-production" },
+      { "label": "Digital Marketing", "link": "/services/digital-marketing" }
+    ],
+    "contactTitle": "Contact Us",
+    "contact": {
+      "email": "hello@kreova.id",
+      "phone": "+62 811-0000-0000",
+      "whatsappUrl": "https://wa.me/6281100000000",
+      "location": "Indonesia — Serving Local & Global Clients"
+    },
+    "socialLinks": [
+      { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "Linkedin" },
+      { "name": "Instagram", "url": "https://instagram.com", "icon": "Instagram" },
+      { "name": "GitHub", "url": "https://github.com", "icon": "Github" }
+    ],
+    "copyright": "© 2026 KREOVA. All rights reserved."
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "seo": {
+    "title": "KREOVA — Creative Technology & Digital Solutions Agency",
+    "description": "KREOVA helps SMEs, startups, and corporate enterprises grow through innovative technology, creative design, and scalable digital solutions.",
+    "ogTitle": "KREOVA — Creative Solutions. Digital Possibilities.",
+    "ogDescription": "We transform ideas into meaningful digital experiences through technology, creativity, and innovation."
+  },
+  "hero": {
+    "eyebrow": "CREATIVE TECHNOLOGY & DIGITAL SOLUTIONS AGENCY",
+    "title": "Turning Ideas Into Digital Excellence.",
+    "description": "We help businesses grow through innovative technology, creative design, and digital solutions tailored to their needs.",
+    "primaryCta": {
+      "label": "Explore Our Services",
+      "link": "/services"
+    },
+    "secondaryCta": {
+      "label": "Discuss Your Project",
+      "link": "/contact"
+    },
+    "image": "/images/home/hero.svg",
+    "imageAlt": "KREOVA digital technology and creative solutions architecture illustration",
+    "highlights": [
+      { "label": "Core Focus", "value": "Web, Apps & Branding" },
+      { "label": "Client Spectrum", "value": "SMEs to Enterprise" },
+      { "label": "Methodology", "value": "Structured & Scalable" }
+    ]
+  },
+  "trustedBy": {
+    "isEnabled": true,
+    "eyebrow": "INDUSTRY SECTORS & CAPABILITIES",
+    "note": "Cross-industry digital capabilities for growing organizations",
+    "items": [
+      { "name": "SMEs & Retail", "code": "01" },
+      { "name": "Tech Startups", "code": "02" },
+      { "name": "Personal Brands", "code": "03" },
+      { "name": "Mid-Market Firms", "code": "04" },
+      { "name": "Corporate & B2B", "code": "05" },
+      { "name": "Creative Ventures", "code": "06" }
+    ]
+  },
+  "about": {
+    "eyebrow": "ABOUT KREOVA",
+    "title": "Your Partner in Digital Transformation.",
+    "description": "KREOVA combines technology, creativity, and innovation to deliver meaningful digital experiences. We partner with organizations from initial concept through reliable, scalable deployment.",
+    "secondaryDescription": "Through a collaborative methodology, we craft solutions aligned with real business goals—serving SMEs, personal businesses, startups, mid-sized companies, and corporate enterprises.",
+    "image": "/images/home/about.svg",
+    "imageAlt": "Visualization of KREOVA digital strategy, design, and software engineering collaboration",
+    "cta": {
+      "label": "Discover More",
+      "link": "/about"
+    },
+    "capabilities": [
+      {
+        "title": "Web & App Engineering",
+        "description": "Modern, fast, and secure architectures built for seamless integration."
+      },
+      {
+        "title": "Brand & Creative Design",
+        "description": "Consistent visual systems designed to build lasting brand trust."
+      },
+      {
+        "title": "Multimedia Production",
+        "description": "Professional visual storytelling and motion assets for digital campaigns."
+      },
+      {
+        "title": "Digital Growth Strategy",
+        "description": "Data-informed visibility and performance marketing execution."
+      }
+    ]
+  },
+  "servicesSection": {
+    "eyebrow": "OUR SERVICES",
+    "title": "Solutions Designed to Move Your Business Forward.",
+    "description": "Integrated capabilities spanning software engineering, creative branding, and digital growth.",
+    "exploreLabel": "Explore Service",
+    "allServicesLabel": "View All Services",
+    "allServicesLink": "/services"
+  },
+  "portfolioSection": {
+    "eyebrow": "OUR WORK",
+    "title": "Selected Projects. Meaningful Results.",
+    "description": "Representative sample case studies demonstrating our standards in design craft, architecture, and technical execution.",
+    "allFilterLabel": "All",
+    "viewProjectLabel": "View Project",
+    "viewAllLabel": "View All Projects",
+    "viewAllLink": "/portfolio",
+    "emptyMessage": "No projects available in this category yet."
+  },
+  "advantages": {
+    "eyebrow": "WHY KREOVA",
+    "title": "Why Businesses Choose KREOVA.",
+    "description": "We combine strategic clarity, engineering discipline, and design sensitivity in every engagement.",
+    "items": [
+      {
+        "icon": "Lightbulb",
+        "title": "Innovative Solutions",
+        "description": "Creative problem-solving powered by modern technology to address real business challenges effectively."
+      },
+      {
+        "icon": "Award",
+        "title": "Professional Expertise",
+        "description": "A multidisciplinary team experienced across software engineering, product design, and digital marketing."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Client-Focused Approach",
+        "description": "Every solution is shaped around a deep understanding of your business model, audience, and objectives."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Quality-Driven Development",
+        "description": "Clean code standards, thorough quality assurance, and strict attention to performance and security."
+      },
+      {
+        "icon": "Layers",
+        "title": "Scalable Technology",
+        "description": "Modular architectural foundations engineered to grow smoothly alongside your operations."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Creative Thinking",
+        "description": "A thoughtful balance between strong visual identity and intuitive user experience across devices."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "OUR PROCESS",
+    "title": "From Ideas to Reality.",
+    "description": "A structured, transparent workflow ensuring every project is delivered on schedule with consistent quality.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Discovery",
+        "description": "Understanding your business vision, user needs, technical constraints, and project scope in detail."
+      },
+      {
+        "step": "02",
+        "title": "Planning",
+        "description": "Defining the project roadmap, information architecture, system specifications, and delivery milestones."
+      },
+      {
+        "step": "03",
+        "title": "Design",
+        "description": "Crafting visual identity, wireframes, and clean, conversion-focused UI/UX interfaces."
+      },
+      {
+        "step": "04",
+        "title": "Development",
+        "description": "Building frontend, backend, and system integrations using modern engineering standards."
+      },
+      {
+        "step": "05",
+        "title": "Testing & Quality Assurance",
+        "description": "Validating functionality, cross-device responsiveness, security, and speed optimization."
+      },
+      {
+        "step": "06",
+        "title": "Launch & Support",
+        "description": "Production deployment backed by monitoring, documentation, and ongoing technical support."
+      }
+    ]
+  },
+  "testimonials": {
+    "isEnabled": true,
+    "eyebrow": "TESTIMONIALS",
+    "title": "What Our Clients Say.",
+    "description": "Demo testimonial layout preview for the initial development phase.",
+    "demoBadge": "Demo Content",
+    "items": [
+      {
+        "name": "Andi Pratama",
+        "position": "Operations Director",
+        "company": "Nusantara Logistics (Sample)",
+        "quote": "KREOVA helped us modernize our company profile and digital booking workflow with remarkably structured communication.",
+        "initials": "AP",
+        "isDemo": true
+      },
+      {
+        "name": "Siti Rahmawati",
+        "position": "Founder",
+        "company": "Kriya Lokal Studio (Sample)",
+        "quote": "From brand identity to our online storefront, the final result feels polished and effortless for our internal team to manage.",
+        "initials": "SR",
+        "isDemo": true
+      },
+      {
+        "name": "Budi Santoso",
+        "position": "Product Manager",
+        "company": "FinEdge Solutions (Sample)",
+        "quote": "Their clean architectural approach made our application rollout smooth and ready for future feature expansion.",
+        "initials": "BS",
+        "isDemo": true
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "LET'S COLLABORATE",
+    "title": "Have a Project in Mind?",
+    "description": "Let's discuss how KREOVA can help transform your ideas into meaningful digital solutions.",
+    "primaryCta": {
+      "label": "Start a Project",
+      "link": "/contact"
+    },
+    "secondaryCta": {
+      "label": "Contact Us",
+      "link": "/contact"
+    }
+  },
+  "placeholder": {
+    "eyebrow": "PAGE IN DEVELOPMENT",
+    "description": "This public route is prepared for KREOVA and will be connected to full page content in the next development phase.",
+    "backHomeLabel": "Back to Home"
+  }
+}

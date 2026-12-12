@@ -1,0 +1,214 @@
+{
+  "seo": {
+    "title": "KREOVA — Creative Technology & Digital Solutions Agency",
+    "description": "KREOVA membantu UMKM, startup, dan perusahaan korporasi bertumbuh melalui teknologi inovatif, desain kreatif, dan solusi digital yang terukur.",
+    "ogTitle": "KREOVA — Creative Solutions. Digital Possibilities.",
+    "ogDescription": "Kami mengubah ide menjadi pengalaman digital yang bermakna melalui teknologi, kreativitas, dan inovasi."
+  },
+  "hero": {
+    "eyebrow": "AGENSI TEKNOLOGI KREATIF & SOLUSI DIGITAL",
+    "title": "Mengubah Ide Menjadi Keunggulan Digital.",
+    "description": "Kami membantu bisnis bertumbuh melalui teknologi inovatif, desain kreatif, dan solusi digital yang disesuaikan dengan kebutuhan Anda.",
+    "primaryCta": {
+      "label": "Jelajahi Layanan Kami",
+      "link": "/services"
+    },
+    "secondaryCta": {
+      "label": "Diskusikan Proyek Anda",
+      "link": "/contact"
+    },
+    "image": "/images/home/hero.svg",
+    "imageAlt": "Ilustrasi arsitektur solusi digital dan teknologi kreatif KREOVA",
+    "highlights": [
+      { "label": "Fokus Layanan", "value": "Web, Aplikasi & Branding" },
+      { "label": "Segmen Klien", "value": "UMKM hingga Korporasi" },
+      { "label": "Pendekatan", "value": "Terstruktur & Skalabel" }
+    ]
+  },
+  "trustedBy": {
+    "isEnabled": true,
+    "eyebrow": "EKOSISTEM & SEKTOR INDUSTRI",
+    "note": "Kapabilitas lintas sektor untuk bisnis bertumbuh",
+    "items": [
+      { "name": "UMKM & Ritel", "code": "01" },
+      { "name": "Startup Teknologi", "code": "02" },
+      { "name": "Bisnis Personal", "code": "03" },
+      { "name": "Perusahaan Menengah", "code": "04" },
+      { "name": "Korporasi & B2B", "code": "05" },
+      { "name": "Industri Kreatif", "code": "06" }
+    ]
+  },
+  "about": {
+    "eyebrow": "TENTANG KREOVA",
+    "title": "Mitra Anda dalam Transformasi Digital.",
+    "description": "KREOVA menggabungkan teknologi, kreativitas, dan inovasi untuk menghadirkan pengalaman digital yang bermakna. Kami mendampingi bisnis dari tahap konsep hingga implementasi sistem yang andal dan siap berkembang.",
+    "secondaryDescription": "Dengan pendekatan kolaboratif, kami merancang solusi yang selaras dengan tujuan bisnis—mulai dari pelaku UMKM dan bisnis personal hingga perusahaan skala menengah dan korporasi.",
+    "image": "/images/home/about.svg",
+    "imageAlt": "Visualisasi kolaborasi strategi digital, desain, dan rekayasa perangkat lunak KREOVA",
+    "cta": {
+      "label": "Pelajari Lebih Lanjut",
+      "link": "/about"
+    },
+    "capabilities": [
+      {
+        "title": "Rekayasa Web & Aplikasi",
+        "description": "Arsitektur modern yang cepat, aman, dan siap terintegrasi."
+      },
+      {
+        "title": "Identitas & Desain Kreatif",
+        "description": "Komunikasi visual yang konsisten untuk membangun kepercayaan merek."
+      },
+      {
+        "title": "Produksi Multimedia",
+        "description": "Konten visual dan animasi berstandar profesional untuk kampanye digital."
+      },
+      {
+        "title": "Strategi Pertumbuhan Digital",
+        "description": "Optimalisasi visibilitas dan performa pemasaran berbasis data."
+      }
+    ]
+  },
+  "servicesSection": {
+    "eyebrow": "LAYANAN KAMI",
+    "title": "Solusi yang Dirancang untuk Menggerakkan Bisnis Anda.",
+    "description": "Layanan terpadu dari pengembangan teknologi hingga produksi kreatif untuk menjawab kebutuhan digital bisnis Anda.",
+    "exploreLabel": "Jelajahi Layanan",
+    "allServicesLabel": "Lihat Semua Layanan",
+    "allServicesLink": "/services"
+  },
+  "portfolioSection": {
+    "eyebrow": "KARYA KAMI",
+    "title": "Proyek Pilihan. Hasil yang Bermakna.",
+    "description": "Contoh studi kasus representatif yang menggambarkan standar kualitas desain, arsitektur, dan eksekusi teknis kami.",
+    "allFilterLabel": "Semua",
+    "viewProjectLabel": "Lihat Proyek",
+    "viewAllLabel": "Lihat Semua Proyek",
+    "viewAllLink": "/portfolio",
+    "emptyMessage": "Belum ada proyek pada kategori ini."
+  },
+  "advantages": {
+    "eyebrow": "KEUNGGULAN KAMI",
+    "title": "Mengapa Bisnis Memilih KREOVA.",
+    "description": "Kami memadukan ketajaman strategi, keahlian teknis, dan kepekaan desain dalam setiap tahap pengerjaan.",
+    "items": [
+      {
+        "icon": "Lightbulb",
+        "title": "Solusi Inovatif",
+        "description": "Pendekatan kreatif berbasis teknologi terkini untuk menyelesaikan tantangan bisnis secara relevan dan efektif."
+      },
+      {
+        "icon": "Award",
+        "title": "Keahlian Profesional",
+        "description": "Tim multidisiplin yang berpengalaman di bidang rekayasa perangkat lunak, desain produk, dan pemasaran digital."
+      },
+      {
+        "icon": "Handshake",
+        "title": "Berorientasi Klien",
+        "description": "Setiap solusi dirancang berdasarkan pemahaman mendalam terhadap model bisnis, target pasar, dan tujuan Anda."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Pengembangan Berkualitas",
+        "description": "Standar kode bersih, pengujian menyeluruh, dan perhatian tinggi terhadap performa serta keamanan sistem."
+      },
+      {
+        "icon": "Layers",
+        "title": "Teknologi Skalabel",
+        "description": "Fondasi arsitektur modular yang mudah dikembangkan seiring pertumbuhan operasional perusahaan Anda."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Pemikiran Kreatif",
+        "description": "Keseimbangan antara estetika visual yang kuat dan pengalaman pengguna yang intuitif di setiap perangkat."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "PROSES KERJA KAMI",
+    "title": "Dari Ide Menjadi Realitas.",
+    "description": "Alur kerja terstruktur dan transparan untuk memastikan setiap proyek selesai tepat waktu dengan hasil optimal.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Discovery",
+        "description": "Memahami visi bisnis, kebutuhan pengguna, tantangan teknis, dan ruang lingkup proyek secara menyeluruh."
+      },
+      {
+        "step": "02",
+        "title": "Planning",
+        "description": "Menyusun peta jalan proyek, arsitektur informasi, spesifikasi sistem, dan lini masa eksekusi."
+      },
+      {
+        "step": "03",
+        "title": "Design",
+        "description": "Merancang identitas visual, wireframe, serta antarmuka UI/UX yang bersih dan berorientasi konversi."
+      },
+      {
+        "step": "04",
+        "title": "Development",
+        "description": "Mengembangkan frontend, backend, dan integrasi sistem menggunakan standar teknologi modern."
+      },
+      {
+        "step": "05",
+        "title": "Testing & QA",
+        "description": "Pengujian fungsionalitas, responsivitas lintas perangkat, keamanan, dan optimasi kecepatan."
+      },
+      {
+        "step": "06",
+        "title": "Launch & Support",
+        "description": "Peluncuran ke lingkungan produksi disertai pemantauan, dokumentasi, dan dukungan berkelanjutan."
+      }
+    ]
+  },
+  "testimonials": {
+    "isEnabled": true,
+    "eyebrow": "TESTIMONI",
+    "title": "Apa Kata Klien Kami.",
+    "description": "Pratinjau format testimoni klien untuk fase pengembangan awal.",
+    "demoBadge": "Konten Demo",
+    "items": [
+      {
+        "name": "Andi Pratama",
+        "position": "Direktur Operasional",
+        "company": "Nusantara Logistik (Contoh)",
+        "quote": "Tim KREOVA membantu kami merapikan sistem profil perusahaan dan alur pemesanan digital dengan komunikasi yang sangat terstruktur.",
+        "initials": "AP",
+        "isDemo": true
+      },
+      {
+        "name": "Siti Rahmawati",
+        "position": "Pendiri",
+        "company": "Kriya Lokal Studio (Contoh)",
+        "quote": "Dari identitas merek hingga toko online, hasilnya terasa profesional dan mudah dikelola oleh tim internal kami.",
+        "initials": "SR",
+        "isDemo": true
+      },
+      {
+        "name": "Budi Santoso",
+        "position": "Manajer Produk",
+        "company": "FinEdge Solutions (Contoh)",
+        "quote": "Pendekatan arsitektur yang rapi membuat pengembangan aplikasi kami berjalan lancar dan siap untuk ekspansi fitur berikutnya.",
+        "initials": "BS",
+        "isDemo": true
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "MARI BERKOLABORASI",
+    "title": "Punya Proyek yang Ingin Diwujudkan?",
+    "description": "Mari diskusikan bagaimana KREOVA dapat membantu mengubah ide Anda menjadi solusi digital yang bermakna.",
+    "primaryCta": {
+      "label": "Mulai Proyek",
+      "link": "/contact"
+    },
+    "secondaryCta": {
+      "label": "Hubungi Kami",
+      "link": "/contact"
+    }
+  },
+  "placeholder": {
+    "eyebrow": "HALAMAN DALAM PENGEMBANGAN",
+    "description": "Halaman ini disiapkan sebagai rute publik KREOVA dan akan terhubung dengan konten lengkap pada fase pengembangan berikutnya.",
+    "backHomeLabel": "Kembali ke Beranda"
+  }
+}
