@@ -9,7 +9,7 @@ class KreovaContentSeeder extends Seeder
 {
     public function run(): void
     {
-        $dataRoot = base_path('../src/data');
+        $dataRoot = base_path('../kreova-frontend/src/data');
 
         DB::table('languages')->upsert([
             ['code' => 'id', 'name' => 'Bahasa Indonesia', 'is_default' => true, 'is_active' => true],

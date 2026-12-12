@@ -12,6 +12,13 @@ dist
 dist-ssr
 .env
 *.local
+kreova-frontend/node_modules
+kreova-frontend/dist
+kreova-frontend/dist-ssr
+kreova-frontend/.env
+kreova-backend/vendor
+kreova-backend/.env
+kreova-backend/database/*.sqlite
 backend/database/*.sqlite
 
 # Editor directories and files

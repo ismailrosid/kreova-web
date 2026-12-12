@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import { Database, Copy, Check, Table2, Code2 } from 'lucide-vue-next'
 import { databaseTables } from '@/services/admin/schemaMetadata'
-import schemaSql from '../../../database/schema.sql?raw'
+import schemaSql from '../../../../database/schema.sql?raw'
 
 const viewMode = ref('tables')
 const copied = ref(false)
